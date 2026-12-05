@@ -1,12 +1,12 @@
 # Yafizham Batubara
 
-**Backend / Applied AI Engineer**
+**Full-stack / Applied AI Engineer**
 
 Fullstack TypeScript / Node.js / NestJS / React + AI Agent Engineer (LLM tool-calling, RAG)
 
 Jakarta, Indonesia · Open to worldwide remote; open to relocation with visa sponsorship
 
-Backend and applied AI engineer who has built and maintained **15+ production applications** across logistics, sales, finance, and internal workflows at **PT Catur Sukses Internasional**. These systems support multiple tenants with custom role-based access control (RBAC) shaped around each business workflow. Core stack: **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, with React/Next.js frontends and framework-free LLM agents in Node.js and Python (custom orchestration loop, tool calling, RAG). Currently building an enterprise AI agent integrated with **Microsoft Dynamics NAV**.
+Forward deploy engineer who has built and maintained **15+ production applications** across logistics, sales, finance, and internal workflows at **PT Catur Sukses Internasional**. These systems support multiple tenants with custom role-based access control (RBAC) shaped around each business workflow. Core stack: **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, with React/Next.js frontends and framework-free LLM agents in Node.js and Python (custom orchestration loop, tool calling, RAG). Currently building an enterprise AI agent integrated with **Microsoft Dynamics NAV**.
 
 **[Email me](mailto:yafizham@pethalvoid.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-yafizham-batubara-b589051a9) · [Explore my repositories](https://github.com/Ham144?tab=repositories)**
 
