@@ -1,14 +1,14 @@
 # Yafizham Batubara
 
-**Full-stack / Applied AI Engineer**
+**Forward Deployed Engineer / Applied AI Engineer**
 
-Fullstack TypeScript / Node.js / NestJS / React + AI Agent Engineer (LLM tool-calling, RAG)
+TypeScript / Node.js / NestJS / React + Python AI agents (LLM tool-calling, RAG), deployed into enterprise systems
 
 Jakarta, Indonesia · Open to worldwide remote; open to relocation with visa sponsorship
 
-Forward deploy engineer who has built and maintained **15+ production applications** across logistics, sales, finance, and internal workflows at **PT Catur Sukses Internasional**. These systems support multiple tenants with custom role-based access control (RBAC) shaped around each business workflow. Core stack: **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, with React/Next.js frontends and framework-free LLM agents in Node.js and Python (custom orchestration loop, tool calling, RAG). Currently building an enterprise AI agent integrated with **Microsoft Dynamics NAV**.
+Forward Deployed Engineer who ships production AI into enterprise systems that already run the business. Built and maintained **15+ production applications** across logistics, sales, finance, and internal workflows at **PT Catur Sukses Internasional**, supporting multiple tenants with custom role-based access control (RBAC) shaped around each business workflow. Core stack: **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, with React/Next.js frontends and framework-free LLM agents in Node.js and Python (custom orchestration loop, tool calling, RAG). Shipped **NexusCore**, an enterprise AI agent platform integrated with **Microsoft Dynamics NAV**: registry-driven tools over internal applications, LDAP login, and human confirmation before any write, so systems of record stay authoritative.
 
-**[LinkedIn](https://www.linkedin.com/in/muhammad-yafizham-batubara-b589051a9) · [Explore my repositories](https://github.com/Ham144?tab=repositories)**
+**[LinkedIn](https://www.linkedin.com/in/yafizham-bb-b589051a9) · [Explore my repositories](https://github.com/Ham144?tab=repositories)**
 
 ## Technical skills
 
@@ -22,7 +22,7 @@ Forward deploy engineer who has built and maintained **15+ production applicatio
 
 **PT Catur Sukses Internasional — Software Engineer** · Jakarta · Oct 2024 – Present
 
-- Built MIDCSI System Hub, the shared Microsoft Dynamics NAV integration platform behind internal apps and external vendors, now adding an AI agent layer.
+- Built MIDCSI System Hub, the shared Microsoft Dynamics NAV integration platform behind internal apps and external vendors, and shipped the NexusCore AI agent layer on top of it.
 - Built and maintain 15+ production applications across logistics, sales, finance, and internal workflows, owning data model, permission rules, APIs, integrations, deployment, and support.
 - Designed multi-tenant systems with custom RBAC shaped around each business workflow.
 - Resolved high-concurrency warehouse scheduling conflicts with Redis caching/locking and optimized PostgreSQL queries.
@@ -289,7 +289,7 @@ flowchart LR
 
 ## How I work
 
-I started most of these projects by designing and coding their foundations myself, from the data model and permission rules to APIs, integrations, deployment, and support. I now use AI tools to speed up implementation, while I remain responsible for architecture, code review, testing, and production behavior. I am most interested in remote backend and applied-AI roles where reliability and measurable business outcomes matter.
+I started most of these projects by designing and coding their foundations myself, from the data model and permission rules to APIs, integrations, deployment, and support. I now use AI tools to speed up implementation, while I remain responsible for architecture, code review, testing, and production behavior. I am most interested in Forward Deployed / Applied AI Engineer roles where production AI has to work inside real enterprise systems, with reliability and measurable business outcomes.
 
 **Languages:** Bahasa Indonesia (Native) · English (Advanced)
 
