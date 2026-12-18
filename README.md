@@ -12,7 +12,7 @@ Forward deploy engineer who has built and maintained **15+ production applicatio
 
 ## Technical skills
 
-- **Backend & APIs:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, REST APIs, WebSockets
+- **Backend & APIs:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, Java, Spring Boot, REST APIs, WebSockets
 - **Frontend & Mobile:** React, Next.js, React Native (Expo), React Flow
 - **Data & Infrastructure:** PostgreSQL, MongoDB, Redis, Prisma, Docker, Linux VPS, Nginx, GitHub Actions, Cloudflare
 - **AI & LLM:** Custom agent orchestration (tool-calling loop), OpenAI / Anthropic / Gemini / OpenRouter APIs, structured outputs, RAG, pgvector, Qdrant, Langfuse observability, eval sets, guardrails
@@ -27,38 +27,60 @@ Forward deploy engineer who has built and maintained **15+ production applicatio
 - Designed multi-tenant systems with custom RBAC shaped around each business workflow.
 - Resolved high-concurrency warehouse scheduling conflicts with Redis caching/locking and optimized PostgreSQL queries.
 
+**PT Horizon Pacific Group — Full-stack Developer** · 2023 – 2024
+
+- Developed backend services using Java and Spring Boot, alongside frontend applications built with Next.js.
+
+**Freelance — Unity Developer** · 2021 – 2023
+
+- Delivered freelance Unity projects using C#.
+
+## AI engineering projects
+
+### 1. [NexusCore — AI Agent & Copilot Platform](https://github.com/Ham144/NexusCore)
+*Python, FastAPI, Pydantic, Qdrant, asyncio, SSE, OpenRouter LLMs*
+
+- Built a custom tool-calling agent architecture from scratch, exposing 15 internal applications and integrating 50+ APIs through agent tools, with separate public and internal-staff personas and prompt-injection guardrails.
+- Implemented RAG over 250 documents, prompt-to-SQL for PostgreSQL, and prompt-to-NoSQL querying for MongoDB; deployed as an internal copilot used by 100 internal users. An e-commerce WordPress plugin is being developed for end-user access.
+- Design rule: the LLM reasons, HTTP tools act, systems of record stay authoritative. Registry-driven tools, LDAP/Active Directory login, SSE streaming, human confirmation before writes.
+
+### 2. [Rachel](https://rachel.pethalvoid.com/)
+*AI-assisted content production and distribution*
+
+- Contributed to orchestration, infrastructure, and the video-rendering pipeline for daily automated upload of carousel and Reels content to social media.
+
 ## Selected projects
 
-### 1. [MIDCSI System Hub — Shared ERP Integration Platform & AI Agent (Microsoft Dynamics NAV)](https://github.com/Ham144/ninth--sales-app-)
-*Node.js, Express, MongoDB, Redis, SOAP/NTLM (httpntlm, xml2js), node-cron, JWT, LDAP, TOTP, OpenRouter LLMs, React 19 + Vite*
-- Built the shared integration backend reused by internal apps (e.g. S-BIT Field Sales CRM) and external vendor companies, with an X-API-key management portal: scoped keys (full / public-catalog), expiry, and revocation.
-- Wrapped Microsoft Dynamics NAV SOAP/NTLM services and engineered nightly cron batch sync of products, customers, and overdue receivables into MongoDB, with SHA-256 change hashing to skip unchanged records; live NAV sales-order status on demand.
-- Delivered a central hub for 16 company apps with login via JWT, LDAP/Active Directory, and TOTP two-factor auth, plus centralized docs and release updates.
-- **AI agent layer (in progress, beta):** tool-calling agent built from scratch with no framework: own tool routing over 10+ ERP tools, public and internal-staff personas, prompt-injection guardrails, per-tenant rate limits and daily budgets, audit logs, embedding retrieval, and a tool-selection eval set.
+### 1. [MIDCSI System Hub — Shared ERP Integration Platform (Microsoft Dynamics NAV)](https://github.com/Ham144/ninth--sales-app-)
+*Node.js, Express, MongoDB, Redis, SOAP/NTLM, node-cron, JWT, LDAP, TOTP, React 19 + Vite, Docker*
+
+- Built the shared integration backend reused by internal apps (e.g. S-BIT Field Sales CRM) and external vendor companies, with an X-API-key management portal supporting scoped keys, expiry, and revocation.
+- Wrapped Microsoft Dynamics NAV SOAP/NTLM services and engineered nightly cron batch sync of products, customers, and overdue receivables into MongoDB, using SHA-256 change hashing to skip unchanged records; live NAV sales-order status on demand.
+- Delivered a central hub for 16 company apps with JWT, LDAP/Active Directory, and TOTP two-factor authentication, plus centralized documentation and release updates.
+- Containerized backend services with Docker for isolated deployment and horizontal scalability.
 
 ### 2. [Warehouse Queue Management System](https://github.com/Ham144/warehouse-queue-management-system)
 *NestJS, PostgreSQL, Redis, Next.js, WebSockets*
-- Booking and queue management across **12+ facilities**, **~2,500 bookings/month**, with no reported booking collisions.
-- Redis distributed locks, Redis-backed WebSocket scaling, live drag-and-drop dock board, LDAP auth, audit logging.
+
+- Built multi-tenant booking and queue management across 12+ facilities, handling approximately 2,500 bookings per month with no reported booking collisions.
+- Implemented Redis distributed locks, Redis-backed WebSocket scaling, a live drag-and-drop dock board, LDAP authentication, and audit logging.
 
 ### 3. [Super POS Mobile](https://github.com/Ham144/super-pos-mobile)
-*React Native (Expo), Express.js, MongoDB, Dynamics NAV, Midtrans*
-- Mobile POS for **40+ outlets and field reps**, **~15,000 transactions/month**, with no reported transaction loss.
-- Offline-first sync and reconciliation, Dynamics NAV SOAP/NTLM shipping/invoicing flows, thermal printing, Midtrans payments.
+*React Native (Expo), Express.js, MongoDB, Dynamics NAV, payment gateway*
+
+- Built a multi-tenant mobile POS for 40+ outlets and field representatives, handling approximately 15,000 transactions per month with no reported transaction loss.
+- Implemented offline-first sync and reconciliation, Dynamics NAV SOAP/NTLM shipping and invoicing flows, thermal printing, payment gateway integration, and custom RBAC.
 
 ### 4. [Approva — Approval Workflow Engine](https://approva-ai.hexadim.com/)
-*Node.js, Express, MongoDB, React Flow, Redis, LDAP*
-- Multi-level approval workflows: **800+ workflows/month** across **5+ departments**.
-- DAG-based workflow resolver, visual graph editor, tenant isolation, Redis caching/rate limiting, Telegram and email notifications.
+*Node.js, Express, MongoDB, Redis, LDAP*
 
-### 5. [BuktiScan — Multi-tenant Invoice Scan & CCTV Evidence System](https://github.com/Ham144/invoTrack)
-*NestJS, Prisma, Socket.IO, FFmpeg, Astro + React, Electron*
-- Multi-tenant logistics system: barcode invoice scans at cashier PCs automatically trigger CCTV (RTSP) recording, with clips auto-cut and synced to the backend.
-- Electron desktop agent ([agent_bukti_scan](https://github.com/Ham144/agent_bukti_scan)) reads USB serial scanners and supports up to 6 scanners + 6 CCTV streams in parallel per workstation; admin dashboard for workstations, scanners, and scan logs.
+- Turned vague initial requirements into a reusable multi-tenant approval layer handling 800+ workflows per month across 5+ departments.
+- Implemented a DAG-based workflow resolver, visual graph editor, tenant isolation, Redis caching/rate limiting, and Telegram/email notifications.
 
-### 6. [Field Sales CRM (S-BIT)](https://github.com/Ham144/field-sales-crm-sbit)
+### 5. [Field Sales CRM (S-BIT)](https://github.com/Ham144/field-sales-crm-sbit)
 *React, Express.js, MongoDB, Leaflet, Dynamics NAV*
-- Geofenced visit and reporting workflows for **50+ sales reps**, **~3,000 client visits/month**, with ERP synchronization.
+
+- Implemented geofenced visit and reporting workflows for 50+ sales representatives and approximately 3,000 client visits per month, with ERP synchronization.
 
 These figures describe systems in use at my current employer; linked repositories provide implementation details where public source is available.
 
@@ -67,11 +89,6 @@ These figures describe systems in use at my current employer; linked repositorie
 | Warehouse queue board | Approva workflow interface | Mobile POS checkout |
 | :---: | :---: | :---: |
 | <img src="assets/screenshots/wqms-realtime-drag-drop-area.webp" width="100%" alt="Warehouse Queue Management System real-time dock board" /> | <img src="assets/screenshots/approval-interactive-workflow.png" width="100%" alt="Approva workflow interface preview" /> | <img src="assets/screenshots/android-pos-small.png" width="100%" alt="Super POS Mobile checkout screens" /> |
-
-## AI and automation projects
-
-- **[Aca](https://aca.pethalvoid.com/)** — WhatsApp AI customer-service assistant built around workflow automation and knowledge retrieval.
-- **[Rachel](https://rachel.pethalvoid.com/)** — AI-assisted content production and distribution system. I work on its orchestration, infrastructure, and video rendering pipeline.
 
 ## System design
 
@@ -274,7 +291,7 @@ flowchart LR
 
 I started most of these projects by designing and coding their foundations myself, from the data model and permission rules to APIs, integrations, deployment, and support. I now use AI tools to speed up implementation, while I remain responsible for architecture, code review, testing, and production behavior. I am most interested in remote backend and applied-AI roles where reliability and measurable business outcomes matter.
 
-**Languages:** Bahasa Indonesia (Native) · English (IELTS General Training: Band 7.0)
+**Languages:** Bahasa Indonesia (Native) · English (Advanced)
 
 **Contact:** [yafizham@pethalvoid.com](mailto:yafizham@pethalvoid.com)
 
