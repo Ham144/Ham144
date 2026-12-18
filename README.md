@@ -52,12 +52,12 @@ Forward deploy engineer who has built and maintained **15+ production applicatio
 ## Selected projects
 
 ### 1. [MIDCSI System Hub — Shared ERP Integration Platform (Microsoft Dynamics NAV)](https://github.com/Ham144/ninth--sales-app-)
-*Node.js, Express, MongoDB, Redis, SOAP/NTLM, node-cron, JWT, LDAP, TOTP, React 19 + Vite, Docker*
+*Node.js, Express, MongoDB, Redis, SOAP/NTLM, node-cron, JWT, LDAP, TOTP, WhatsApp OTP, React 19 + Vite*
 
 - Built the shared integration backend reused by internal apps (e.g. S-BIT Field Sales CRM) and external vendor companies, with an X-API-key management portal supporting scoped keys, expiry, and revocation.
 - Wrapped Microsoft Dynamics NAV SOAP/NTLM services and engineered nightly cron batch sync of products, customers, and overdue receivables into MongoDB, using SHA-256 change hashing to skip unchanged records; live NAV sales-order status on demand.
 - Delivered a central hub for 16 company apps with JWT, LDAP/Active Directory, and TOTP two-factor authentication, plus centralized documentation and release updates.
-- Containerized backend services with Docker for isolated deployment and horizontal scalability.
+- Documented API surface of 98 paths / 101 operations (OpenAPI 3.0.3, Swagger UI + Postman collection served by the backend): auth with TOTP and WhatsApp OTP, sales orders, two NAV SOAP service surfaces (shipment, invoicing, cash receipt, inventory), source-of-truth user/org APIs, and a NexusCore HTTP tool surface.
 
 ### 2. [Warehouse Queue Management System](https://github.com/Ham144/warehouse-queue-management-system)
 *NestJS, PostgreSQL, Redis, Next.js, WebSockets*
