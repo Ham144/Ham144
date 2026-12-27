@@ -1,32 +1,37 @@
 # Yafiz Ham
 
-**AI Agent Orchestration & Automation Engineer | Ex-Senior Full-Stack Engineer**
+**AI Agent Orchestration, Automation & Growth Engineering Lead | Ex-Senior Full-Stack Engineer**
 
 Jakarta, Indonesia · Only accepting remote positions
 
-Built production systems before the AI hype. Live-coding ready. Ex-Senior Full-Stack AI Engineer building and maintaining **15+ production applications** and managing **14 dedicated production servers** across enterprise operations (**15,000+ monthly transactions, 2,500+ bookings, 800+ approval workflows**). Now focused on multi-agent orchestration, workflow automation, custom tool-calling agents, RAG, and legacy ERP integrations that hold up in production.
+Hands-on technical lead and Ex-Senior Full-Stack Engineer who owns architecture, AI agent orchestration, growth and paid acquisition (Meta Ads and GTM outbound), and enterprise production operations end to end. Built and maintains **15+ production applications** and manages **14 dedicated production servers** across enterprise operations (**15,000+ monthly transactions, 2,500+ bookings, 800+ approval workflows**), working directly with management to turn business requirements into delivered systems. Built production systems before the AI hype; live-coding ready. Not a ticket-taker waiting on task lists or micromanaged KPIs—best utilized as an autonomous Technical Lead, Head of AI & Automation, or End-to-End Systems Owner given a business outcome to architect, build, and run. Now leads multi-agent orchestration, workflow automation, custom tool-calling agents, RAG, legacy ERP integrations, and automated growth pipelines that hold up in production.
 
 **[LinkedIn](https://www.linkedin.com/in/yafizham-bb-b589051a9) · [Repositories](https://github.com/Ham144?tab=repositories) · [yafizham@pethalvoid.com](mailto:yafizham@pethalvoid.com)**
 
-## Technical skills
+## Core skills
 
+- **Leadership & Operations Ownership:** End-to-end system architecture, stakeholder & executive alignment, requirements translation with management, multi-app delivery across 15+ production applications, operations of 14 dedicated production servers, vendor & ERP integration governance, deployment & production support
 - **AI Coding Agents:** Cursor (Grok Build), Claude Code, OpenAI Codex, Windsurf, Replit Agent
 - **Multi-Agent Orchestration:** Grok Bot, Muse, Claude, ChatGPT, OpenClaw, Hermes, Dots, MCP (Model Context Protocol), custom tool-calling agents, guardrails & evaluation sets, structured outputs
-- **Automation, Model APIs & Media AI:** n8n, OpenRouter, Alibaba Cloud Model Studio, OpenAI / Anthropic / Gemini APIs, RAG (Qdrant, pgvector), Langfuse, Deepgram, Runware, ElevenLabs, Meta Graph API, Saleshandy, Zapmail, Redis reply routing
-- **Backend & APIs:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, Java, Spring Boot, REST APIs, WebSockets
+- **Automation, Model APIs & Media AI:** n8n, OpenRouter, Alibaba Cloud Model Studio, OpenAI / Anthropic / Gemini APIs, RAG (Qdrant, pgvector), Langfuse, Deepgram, Runware, ElevenLabs
+- **Growth, Paid Ads & GTM Engineering:** Meta Ads (campaign management, creative testing, B2C/B2B acquisition funnels), Meta Graph & Marketing API, Saleshandy, Zapmail (multi-domain rotation), Redis reply routing, automated content/video pipelines, WhatsApp & CRM lead capture
+- **Backend & APIs:** TypeScript, Node.js, NestJS, Express.js, MERN (MongoDB, Express.js, React, Node.js), Python, FastAPI, Java, Spring Boot, REST APIs, WebSockets
 - **Enterprise Integrations:** Microsoft Dynamics NAV (SOAP/NTLM), LDAP/Active Directory, Midtrans / payment gateways, WhatsApp, Telegram
 - **Data & Infrastructure:** PostgreSQL, MongoDB, Redis, Prisma, Docker, Linux VPS (14 production servers), Nginx, GitHub Actions, Cloudflare
 - **Frontend & Mobile:** React, Next.js, React Native (Expo), React Flow
+- **Languages:** Indonesian (Native), English (Fluent)
 
 ## Experience
 
-**PT Catur Sukses Internasional — Full-Stack & Applied AI Engineer** · Jakarta, Indonesia · 2024 – Present
+**PT Catur Sukses Internasional — Full-stack Developer** · Jakarta, Indonesia · 2024 – Present
 
-- Built and maintained **15+ production applications** across logistics, sales, finance, and internal operations as the company's primary software engineer, owning architecture, data modeling, APIs, integrations, deployment, and production support end to end.
-- Managed **14 dedicated production servers** with isolated hosts/IPs for object storage, the reusable Microsoft Dynamics NAV SOAP/NTLM wrapper, the RAG chatbot, and internal production applications.
-- Architected a shared Microsoft Dynamics NAV ERP integration platform reused across internal apps and external vendor integrations; designed multi-tenant RBAC and solved high-concurrency warehouse dock scheduling with Redis distributed locks and PostgreSQL query optimization.
+- Built and maintained **15+ production applications** across logistics, sales, finance, and internal operations as the company's primary software engineer, owning each system end to end.
+- Managed **14 dedicated production servers**, with separate server IPs/hosts for object storage, the reusable Microsoft Dynamics NAV SOAP/NTLM wrapper, the RAG chatbot, and the internal production applications.
+- Worked directly with management and operational teams to identify business problems, translate operational requirements into software solutions, and continuously deliver new applications and features.
+- Owned the engineering lifecycle, including requirements analysis, system architecture, database design, backend and frontend development, ERP integrations, deployment, and production support.
+- Built and maintained a shared Microsoft Dynamics NAV integration platform reused across internal applications and external vendor integrations; designed multi-tenant systems and custom RBAC, and addressed warehouse scheduling and concurrency challenges using Redis and PostgreSQL.
 
-**PT Horizon Pacific Group — Full-Stack Developer** · Remote, Medan · 2022 – 2024
+**PT Horizon Pacific Group — Full-stack Developer** · Remote, Medan · 2022 – 2024
 
 - Delivered production backend services in **Java and Spring Boot** alongside heavy **MERN-stack** web applications (**MongoDB, Express.js, React, Node.js, Next.js**) for private company systems (proprietary repositories, not publicly hosted on GitHub).
 
@@ -39,11 +44,12 @@ Built production systems before the AI hype. Live-coding ready. Ex-Senior Full-S
 - Served **100 internal users** as an enterprise copilot using RAG over **250 documents** in Qdrant (with pgvector in the stack), prompt-to-SQL for PostgreSQL, and prompt-to-NoSQL for MongoDB; an e-commerce WordPress plugin is in development for end-user access.
 - Kept Microsoft Dynamics NAV authoritative: LDAP/Active Directory login, live stock and pricing via HTTP tools rather than RAG, human confirmation required before writing sales-order drafts, usage tracking (model, tokens, tools, latency), OpenRouter + Alibaba Cloud Model Studio + OpenAI/Anthropic/Gemini model access, and Langfuse observability with evaluation sets.
 
-### 2. Multi-Agent Operations & Outbound Automation
-*Grok Bot, Muse, Claude, ChatGPT, OpenClaw, Hermes, Dots, MCP, n8n, Saleshandy, Zapmail, Redis*
+### 2. Multi-Agent Operations, GTM Outbound & Paid Acquisition
+*Grok Bot, Muse, Claude, ChatGPT, OpenClaw, Hermes, Dots, MCP, n8n, Saleshandy, Zapmail, Redis, Meta Ads, Meta Graph & Marketing API*
 
 - Runs parallel multi-agent workflows across Grok Bot, Muse, Claude, ChatGPT, OpenClaw, Hermes, and Dots, connected via **MCP (Model Context Protocol)** and backed by a shared GitHub memory between Muse and ChatGPT to prevent duplicate outreach.
-- Built outbound infrastructure across **10 Zapmail inboxes** rotated in Saleshandy over separate domains, paired with n8n workflows and Redis reply routing for inbound responses.
+- Built GTM outbound infrastructure across **10 Zapmail inboxes** rotated in Saleshandy over separate domains, paired with n8n workflows and Redis reply routing for inbound responses.
+- Runs Meta Ads campaign management and creative testing for B2C and B2B acquisition funnels, with Meta Graph & Marketing API automation and WhatsApp & CRM lead capture for incoming leads.
 - Ships and maintains production systems using AI coding agents: **Cursor (Grok Build), Claude Code, OpenAI Codex, Windsurf, and Replit Agent**.
 
 ### 3. [Automated AI Content & Video Production Pipeline](https://rachel.pethalvoid.com/)
@@ -291,7 +297,7 @@ flowchart LR
 
 ## How I work
 
-I own architecture end to end and stay live-coding ready. I build production-grade multi-agent AI and automation systems without sacrificing reliability or system-of-record integrity—Dynamics NAV and other sources of truth stay authoritative while agents and workflows do the work around them.
+I own architecture end to end and stay live-coding ready. I build production-grade multi-agent AI, automation, and growth systems without sacrificing reliability or system-of-record integrity—Dynamics NAV and other sources of truth stay authoritative while agents and workflows do the work around them. Best utilized as an autonomous Technical Lead, Head of AI & Automation, or End-to-End Systems Owner given a business outcome to architect, build, and run.
 
 **Languages:** Indonesian (Native) · English (Fluent)
 
