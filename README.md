@@ -1,39 +1,36 @@
-# yafisam
+# Yafiz Ham
 
-**Forward Deployed Engineer / Applied AI Engineer**
+**AI Agent Orchestration & Automation Engineer | Ex-Senior Full-Stack Engineer**
 
-TypeScript / Node.js / NestJS / React + Python AI agents (LLM tool-calling, RAG), deployed into enterprise systems
+Jakarta, Indonesia · Only accepting remote positions
 
-Jakarta, Indonesia · Open to worldwide remote; open to relocation with visa sponsorship
-
-Forward Deployed Engineer who ships production AI into enterprise systems that already run the business. Built and maintained **15+ production applications** across logistics, sales, finance, and internal workflows at **PT Catur Sukses Internasional**, supporting multiple tenants with custom role-based access control (RBAC) shaped around each business workflow. Core stack: **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, with React/Next.js frontends and framework-free LLM agents in Node.js and Python (custom orchestration loop, tool calling, RAG). Shipped **NexusCore**, an enterprise AI agent platform integrated with **Microsoft Dynamics NAV**: registry-driven tools over internal applications, LDAP login, and human confirmation before any write, so systems of record stay authoritative.
+I built production systems before the AI hype, and I still ship that way: live-coding ready, architecture-first, and responsible for what hits production. I own **15+ production applications** across **14 dedicated production servers**—object storage, a reusable Dynamics NAV SOAP/NTLM wrapper, a RAG chatbot, and internal enterprise apps. Today the focus is multi-agent orchestration, workflow automation, custom tool-calling agents, RAG, and legacy ERP integrations that keep systems of record authoritative.
 
 **[LinkedIn](https://www.linkedin.com/in/yafizham-bb-b589051a9) · [Explore my repositories](https://github.com/Ham144?tab=repositories)**
 
 ## Technical skills
 
+- **AI Coding Agents & IDEs:** Cursor (Grok Build), Claude Code, OpenAI Codex, Windsurf, Replit Agent
+- **Multi-Agent Orchestration & Protocols:** Grok Bot, Muse, Claude, ChatGPT, OpenClaw, Hermes, Dots, MCP (Model Context Protocol), custom tool-calling loops, guardrails & evaluation sets
+- **Automation, Model APIs & Media AI:** n8n, OpenRouter, Alibaba Cloud Model Studio, OpenAI / Anthropic / Gemini APIs, RAG (Qdrant, pgvector), Langfuse, Deepgram, Runware, ElevenLabs, Meta Graph API, Saleshandy, Zapmail
 - **Backend & APIs:** TypeScript, Node.js, NestJS, Express.js, Python, FastAPI, Java, Spring Boot, REST APIs, WebSockets
 - **Frontend & Mobile:** React, Next.js, React Native (Expo), React Flow
-- **Data & Infrastructure:** PostgreSQL, MongoDB, Redis, Prisma, Docker, Linux VPS, Nginx, GitHub Actions, Cloudflare
-- **AI & LLM:** Custom agent orchestration (tool-calling loop), OpenAI / Anthropic / Gemini / OpenRouter APIs, structured outputs, RAG, pgvector, Qdrant, Langfuse observability, eval sets, guardrails
+- **Data & Infrastructure:** PostgreSQL, MongoDB, Redis, Prisma, Docker, Linux VPS (14 production servers), Nginx, GitHub Actions, Cloudflare
 - **Enterprise Integrations:** Microsoft Dynamics NAV (SOAP/NTLM), LDAP/Active Directory, Midtrans, WhatsApp, Telegram
 
 ## Experience
 
-**PT Catur Sukses Internasional — Software Engineer** · Jakarta · Oct 2024 – Present
+**PT Catur Sukses Internasional — Full-Stack & Applied AI Engineer** · Jakarta · 2024 – Present
 
-- Built MIDCSI System Hub, the shared Microsoft Dynamics NAV integration platform behind internal apps and external vendors, and shipped the NexusCore AI agent layer on top of it.
-- Built and maintain 15+ production applications across logistics, sales, finance, and internal workflows, owning data model, permission rules, APIs, integrations, deployment, and support.
+- Built and maintain **15+ production applications** across logistics, sales, finance, and internal workflows, running on **14 dedicated production servers** that cover object storage, a reusable Dynamics NAV SOAP/NTLM middleware layer, a RAG chatbot, and internal operations.
+- Built the shared Microsoft Dynamics NAV ERP integration platform behind internal apps and external vendors, and shipped the NexusCore AI agent layer on top of it.
 - Designed multi-tenant systems with custom RBAC shaped around each business workflow.
 - Resolved high-concurrency warehouse scheduling conflicts with Redis caching/locking and optimized PostgreSQL queries.
 
-**PT Horizon Pacific Group — Full-stack Developer** · 2023 – 2024
+**PT Horizon Pacific Group — Full-Stack Developer** · Remote, Medan · 2022 – 2024
 
-- Developed backend services using Java and Spring Boot, alongside frontend applications built with Next.js.
-
-**Freelance — Unity Developer** · 2021 – 2023
-
-- Delivered freelance Unity projects using C#.
+- Built production backend services in Java and Spring Boot for proprietary company projects (company repositories are private and not publicly hosted on GitHub).
+- Delivered heavy MERN-stack web applications (MongoDB, Express.js, React, Node.js, Next.js) for internal products and client-facing workflows.
 
 ## AI engineering projects
 
@@ -44,40 +41,48 @@ Forward Deployed Engineer who ships production AI into enterprise systems that a
 - Implemented RAG over 250 documents, prompt-to-SQL for PostgreSQL, and prompt-to-NoSQL querying for MongoDB; deployed as an internal copilot used by 100 internal users. An e-commerce WordPress plugin is being developed for end-user access.
 - Design rule: the LLM reasons, HTTP tools act, systems of record stay authoritative. Registry-driven tools, LDAP/Active Directory login, SSE streaming, human confirmation before writes.
 
-### 2. [Rachel](https://rachel.pethalvoid.com/)
-*AI-assisted content production and distribution*
+### 2. Multi-Agent Operations & Outbound Automation Stack
+*Grok Bot, Muse, Claude, OpenRouter, MCP, n8n, Saleshandy, Zapmail, Redis*
 
-- Contributed to orchestration, infrastructure, and the video-rendering pipeline for daily automated upload of carousel and Reels content to social media.
+- Run a production multi-agent operations stack where Grok Bot, Muse, and Claude coordinate research, drafting, and review through MCP tool surfaces and OpenRouter model routing.
+- Automate outbound and reply workflows with n8n, Saleshandy, and Zapmail, using Redis for reply routing and state across channels.
+- Ship day-to-day changes through AI coding agents—Cursor, Claude Code, OpenAI Codex, Windsurf, and Replit Agent—while owning architecture, guardrails, and production behavior.
+
+### 3. [Automated AI Content & Video Production Pipeline](https://rachel.pethalvoid.com/)
+*Orchestration, n8n, Meta Graph API, ElevenLabs, Runware, Deepgram*
+
+- Built and operate an automated content and video production pipeline that orchestrates generation, rendering, and publishing through n8n.
+- Integrates Meta Graph API for social distribution, ElevenLabs and Runware for voice and media generation, and Deepgram for speech processing, supporting daily carousel and Reels uploads.
 
 ## Selected projects
 
-### 1. [MIDCSI System Hub — Shared ERP Integration Platform (Microsoft Dynamics NAV)](https://github.com/Ham144/ninth--sales-app-)
+### 1. [Enterprise ERP Integration Gateway & Central Auth Hub (Microsoft Dynamics NAV)](https://github.com/Ham144/ninth--sales-app-)
 *Node.js, Express, MongoDB, Redis, SOAP/NTLM, node-cron, JWT, LDAP, TOTP, WhatsApp OTP, React 19 + Vite*
 
-- Built the shared integration backend reused by internal apps (e.g. S-BIT Field Sales CRM) and external vendor companies, with an X-API-key management portal supporting scoped keys, expiry, and revocation.
+- Built the shared integration backend reused by internal apps (e.g. the field sales CRM) and external vendor companies, with an X-API-key management portal supporting scoped keys, expiry, and revocation.
 - Wrapped Microsoft Dynamics NAV SOAP/NTLM services and engineered nightly cron batch sync of products, customers, and overdue receivables into MongoDB, using SHA-256 change hashing to skip unchanged records; live NAV sales-order status on demand.
 - Delivered a central hub for 16 company apps with JWT, LDAP/Active Directory, and TOTP two-factor authentication, plus centralized documentation and release updates.
 - Documented API surface of 98 paths / 101 operations (OpenAPI 3.0.3, Swagger UI + Postman collection served by the backend): auth with TOTP and WhatsApp OTP, sales orders, two NAV SOAP service surfaces (shipment, invoicing, cash receipt, inventory), source-of-truth user/org APIs, and a NexusCore HTTP tool surface.
 
-### 2. [Warehouse Queue Management System](https://github.com/Ham144/warehouse-queue-management-system)
+### 2. [Distributed Warehouse Dock & Queue Management System](https://github.com/Ham144/warehouse-queue-management-system)
 *NestJS, PostgreSQL, Redis, Next.js, WebSockets*
 
 - Built multi-tenant booking and queue management across 12+ facilities, handling approximately 2,500 bookings per month with no reported booking collisions.
 - Implemented Redis distributed locks, Redis-backed WebSocket scaling, a live drag-and-drop dock board, LDAP authentication, and audit logging.
 
-### 3. [Super POS Mobile](https://github.com/Ham144/super-pos-mobile)
+### 3. [Offline-First Multi-Tenant Mobile POS & ERP Invoicing](https://github.com/Ham144/super-pos-mobile)
 *React Native (Expo), Express.js, MongoDB, Dynamics NAV, payment gateway*
 
 - Built a multi-tenant mobile POS for 40+ outlets and field representatives, handling approximately 15,000 transactions per month with no reported transaction loss.
 - Implemented offline-first sync and reconciliation, Dynamics NAV SOAP/NTLM shipping and invoicing flows, thermal printing, payment gateway integration, and custom RBAC.
 
-### 4. [Approva — Approval Workflow Engine](https://approva-ai.hexadim.com/)
+### 4. [DAG-Based Multi-Tenant Approval Workflow Engine](https://approva-ai.hexadim.com/)
 *Node.js, Express, MongoDB, Redis, LDAP*
 
 - Turned vague initial requirements into a reusable multi-tenant approval layer handling 800+ workflows per month across 5+ departments.
 - Implemented a DAG-based workflow resolver, visual graph editor, tenant isolation, Redis caching/rate limiting, and Telegram/email notifications.
 
-### 5. [Field Sales CRM (S-BIT)](https://github.com/Ham144/field-sales-crm-sbit)
+### 5. [Geofenced Field Sales CRM & ERP Sync Platform](https://github.com/Ham144/field-sales-crm-sbit)
 *React, Express.js, MongoDB, Leaflet, Dynamics NAV*
 
 - Implemented geofenced visit and reporting workflows for 50+ sales representatives and approximately 3,000 client visits per month, with ERP synchronization.
@@ -86,14 +91,14 @@ These figures describe systems in use at my current employer; linked repositorie
 
 ### Product screenshots
 
-| Warehouse queue board | Approva workflow interface | Mobile POS checkout |
+| Distributed warehouse dock board | DAG approval workflow interface | Offline-first mobile POS checkout |
 | :---: | :---: | :---: |
-| <img src="assets/screenshots/wqms-realtime-drag-drop-area.webp" width="100%" alt="Warehouse Queue Management System real-time dock board" /> | <img src="assets/screenshots/approval-interactive-workflow.png" width="100%" alt="Approva workflow interface preview" /> | <img src="assets/screenshots/android-pos-small.png" width="100%" alt="Super POS Mobile checkout screens" /> |
+| <img src="assets/screenshots/wqms-realtime-drag-drop-area.webp" width="100%" alt="Distributed Warehouse Dock & Queue Management System real-time dock board" /> | <img src="assets/screenshots/approval-interactive-workflow.png" width="100%" alt="DAG-Based Multi-Tenant Approval Workflow Engine interface preview" /> | <img src="assets/screenshots/android-pos-small.png" width="100%" alt="Offline-First Multi-Tenant Mobile POS checkout screens" /> |
 
 ## System design
 
 <details>
-<summary><strong>Approva — approval workflow engine</strong></summary>
+<summary><strong>DAG-Based Multi-Tenant Approval Workflow Engine</strong></summary>
 
 ```mermaid
 graph TB
@@ -143,7 +148,7 @@ graph TB
 </details>
 
 <details>
-<summary><strong>Warehouse Queue Management System — real-time scheduling</strong></summary>
+<summary><strong>Distributed Warehouse Dock & Queue Management System — real-time scheduling</strong></summary>
 
 ```mermaid
 graph TB
@@ -190,7 +195,7 @@ graph TB
 </details>
 
 <details>
-<summary><strong>Super POS Mobile — ERP integration and offline/online flows</strong></summary>
+<summary><strong>Offline-First Multi-Tenant Mobile POS & ERP Invoicing — ERP integration and offline/online flows</strong></summary>
 
 ```mermaid
 graph TD
@@ -289,9 +294,8 @@ flowchart LR
 
 ## How I work
 
-I started most of these projects by designing and coding their foundations myself, from the data model and permission rules to APIs, integrations, deployment, and support. I now use AI tools to speed up implementation, while I remain responsible for architecture, code review, testing, and production behavior. I am most interested in Forward Deployed / Applied AI Engineer roles where production AI has to work inside real enterprise systems, with reliability and measurable business outcomes.
+I own the architecture end to end—data model, permissions, APIs, integrations, deployment, and production support. I am live-coding ready and still ship that way when it matters. Day to day I orchestrate multi-agent AI stacks in production (coding agents, MCP tool surfaces, n8n workflows, and custom tool-calling loops), while remaining responsible for review, testing, and production behavior. I am looking for remote roles where multi-agent orchestration and automation have to work inside real enterprise systems, with reliability and measurable outcomes.
 
-**Languages:** Bahasa Indonesia (Native) · English (Advanced)
+**Languages:** Indonesian (Native) · English (Fluent)
 
-**Contact:** [yafizham@pethalvoid.com](mailto:yafizham@pethalvoid.com)
-
+**Contact:** [yafizham@pethalvoid.com](mailto:yafizham@pethalvoid.com) · [LinkedIn](https://www.linkedin.com/in/yafizham-bb-b589051a9)
